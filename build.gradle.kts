@@ -1,6 +1,6 @@
 plugins {
-    kotlin("multiplatform") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("multiplatform") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
 }
 
 group = "com.bkahlert.busy-screen"
@@ -27,14 +27,14 @@ kotlin {
     sourceSets {
         commonMain.dependencies {
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
-            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
         }
         commonTest.dependencies {
             implementation(kotlin("test"))
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
         }
         jsMain.dependencies {
-            val ktorVersion = "3.6.0"
+            val ktorVersion = "3.6.2"
             implementation("io.ktor:ktor-client-core:$ktorVersion")
             implementation("io.ktor:ktor-client-js:$ktorVersion")
             implementation("io.ktor:ktor-client-websockets:$ktorVersion")
